@@ -67,6 +67,27 @@
 
   --accent: oklch(0.80 0.12 60);
   --accent-foreground: oklch(0.20 0.05 55);
+  /* Rich golden apricot / warm bronze foundation — visibly luminous */
+  --background: oklch(0.32 0.07 55);
+  --foreground: oklch(0.97 0.02 70);
+
+  --card: oklch(0.40 0.085 55 / 0.68);
+  --card-foreground: oklch(0.97 0.02 70);
+  --popover: oklch(0.37 0.08 55);
+  --popover-foreground: oklch(0.97 0.02 70);
+
+  /* Rose pink primary */
+  --primary: oklch(0.72 0.18 5);
+  --primary-foreground: oklch(0.14 0.04 55);
+
+  --secondary: oklch(0.44 0.08 55);
+  --secondary-foreground: oklch(0.97 0.02 70);
+
+  --muted: oklch(0.46 0.085 55);
+  --muted-foreground: oklch(0.70 0.04 55);
+
+  --accent: oklch(0.82 0.14 85);
+  --accent-foreground: oklch(0.14 0.04 55);
 
   --destructive: oklch(0.6 0.24 27);
   --destructive-foreground: oklch(0.98 0.01 60);
@@ -74,6 +95,9 @@
   --border: oklch(0.75 0.07 55 / 0.4);
   --input: oklch(0.60 0.08 55 / 0.5);
   --ring: oklch(0.80 0.12 60 / 0.6);
+  --border: oklch(0.56 0.10 55 / 0.5);
+  --input: oklch(0.44 0.08 55 / 0.5);
+  --ring: oklch(0.82 0.14 85 / 0.6);
 
   /* Brand extras */
   --gold: oklch(0.82 0.14 85);        /* champagne gold */
@@ -123,6 +147,11 @@
       radial-gradient(circle at 0% 100%,   #C1DE97 0%, rgba(193,222,151,0) 55%),
       radial-gradient(circle at 100% 100%, #83C7EB 0%, rgba(131,199,235,0) 55%),
       linear-gradient(135deg, #F0B080 0%, #F38497 33%, #C1DE97 66%, #83C7EB 100%);
+    background-image:
+      radial-gradient(ellipse 1200px 800px at 15% -10%, oklch(0.72 0.18 5 / 0.18), transparent 60%),
+      radial-gradient(ellipse 1000px 700px at 100% 25%, oklch(0.82 0.14 85 / 0.16), transparent 60%),
+      radial-gradient(ellipse 1400px 600px at 50% 120%, oklch(0.78 0.11 70 / 0.14), transparent 55%),
+      radial-gradient(ellipse 1000px 600px at 70% 60%, oklch(0.78 0.12 65 / 0.08), transparent 55%);
     background-attachment: fixed;
   }
 
